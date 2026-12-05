@@ -57,7 +57,7 @@ DRM (required for platforms like Netflix and spotify) simply requires overriding
   inputs.nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
   inputs.vieb-nix.url = "github:tejing1/vieb-nix";
   inputs.vieb-nix.inputs.nixpkgs.follows = "nixpkgs";
-  inputs.electron-castlabs = "github:SweatyCircle439/nix-castlabs-electron";
+  inputs.electron-castlabs.url = "github:SweatyCircle439/nix-castlabs-electron";
   inputs.electron-castlabs.inputs.nixpkgs.follows = "nixpkgs";
   outputs = { nixpkgs, vieb-nix, ...}: {
     hostname = nixpkgs.lib.nixosSystem {
