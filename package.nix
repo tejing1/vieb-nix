@@ -3,16 +3,12 @@
   buildNpmPackage,
   fetchFromGitHub,
   electron,
-  electron_45 ? electron,
   makeWrapper,
   python3,
   makeDesktopItem,
   copyDesktopItems,
   lib,
 }:
-let
-  electron = electron_45;
-in
 buildNpmPackage (finalAttrs: {
   pname = "vieb";
   version = "12.12.1";
